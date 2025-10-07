@@ -1,0 +1,62 @@
+body{
+            margin: 0;
+        }
+        header{
+            display: flex;
+            height: 10vh;
+        }
+        .logo{
+            background: lightgreen;
+            padding: 5%;
+            margin: 1px;
+        }
+        .menu{
+            background: orange;
+            padding: 5%;
+            margin: 1px;
+        }
+        nav{
+            height: 5vh;
+            background: lightgrey;
+            padding: 3%;
+            margin: 1px;
+        }
+        main{
+            display: flex;
+            height: 75vh;
+        }
+        aside{
+            background: lightcoral;
+            width: 25%;
+            padding: 3%;
+            margin: 1px;
+        }
+        section{
+            background: skyblue;
+            flex: 1;
+            padding: 20%;
+            margin: 1px;
+        }
+        footer{
+            height: 10vh;
+            width: 100vw;
+            display: flex;
+        }
+        .rodape_left{
+            background: rgb(216, 11, 216);
+            width:10%;
+            padding:20%;
+            margin: 1px
+        }
+        .rodape_right{
+            background: rgb(14, 11, 216);
+            flex: 1;
+            padding: 20%;
+            margin: 1px
+        }
+        .rodape_center{
+            background: rgb(231, 216, 5);
+            padding:20%;
+            flex: 1;
+            margin: 1px
+        }
